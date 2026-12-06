@@ -1,0 +1,12 @@
+# data lives in S3, not Git (and can be recreated with src/generate_data.py)
+data/
+output/
+
+# Python cache files
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# secrets and local environments
+.env
+.venv/
